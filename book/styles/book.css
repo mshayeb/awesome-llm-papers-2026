@@ -212,10 +212,32 @@ a { color: inherit; }
 }
 .paper-block { border-top: 1px solid #e2e8f0; padding-top: 8px; }
 .paper-block-label { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent, var(--part-blue)); margin-bottom: 3px; }
-.paper-block p { margin: 0; font-size: 0.81rem; color: var(--ink); line-height: 1.46; }
+.paper-block p { margin: 0; font-size: 0.79rem; color: var(--ink); line-height: 1.42; }
+.paper-diagram {
+  background: #0b1220;
+  border: 1px solid #1e293b;
+  border-radius: 5px;
+  padding: 7px 8px 6px;
+}
+.paper-diagram-label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+.paper-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .paper-takeaway {
   margin-top: auto; background: #f8fafc; border-left: 3px solid var(--accent, var(--part-blue));
-  padding: 8px 11px; font-size: 0.79rem; color: var(--ink); border-radius: 0 3px 3px 0;
+  padding: 7px 10px; font-size: 0.77rem; color: var(--ink); border-radius: 0 3px 3px 0;
 }
 .paper-takeaway strong { color: var(--accent, var(--part-blue)); }
 
