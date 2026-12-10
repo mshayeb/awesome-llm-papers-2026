@@ -20,8 +20,10 @@ A curated, visual engineering digest of the **20 most influential AI, LLM, and M
 | `book/top-20-llm-papers-2026.pdf` | Complete 20-page visual landscape PDF with clickable `arXiv` and official GitHub links. |
 | `book/index.html` | Interactive HTML/CSS visual handbook with sidebar navigation and Print-to-PDF export. |
 | `papers/papers-catalog.md` | Full Markdown digest of all 20 papers for fast reading directly on GitHub. |
-| `assets/linkedin-poster.pdf` | Clickable LinkedIn Document poster PDF linking directly to `https://github.com/mshayeb/awesome-llm-papers-2026`. |
-| `assets/linkedin-poster.jpg` | High-resolution LinkedIn poster image with full `https://` URL. |
+| `assets/linkedin-poster.pdf` | Clickable LinkedIn cover poster PDF linking directly to `https://github.com/mshayeb/awesome-llm-papers-2026`. |
+| `assets/linkedin-poster.jpg` | High-resolution LinkedIn cover poster image with full `https://` URL. |
+| `assets/linkedin-papers-summary-poster.png` | Retina 2400×3000 LinkedIn cheat-sheet poster showing all 20 papers + 1-line summaries. |
+| `assets/linkedin-papers-summary-poster.pdf` | Clickable 1-page PDF cheat-sheet poster (40 clickable arXiv links + clickable GitHub URL). |
 
 ### Preview the Interactive Visual Handbook Locally
 ```bash

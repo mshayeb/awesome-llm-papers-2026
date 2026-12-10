@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Top 20 AI &amp; LLM Research Papers (2025–2026) — Summary Poster</title>
+  <style>
+    @page { size: 1200px 1500px; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1200px;
+      height: 1500px;
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: "Inter", "Avenir Next", "Helvetica Neue", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+
+    .poster {
+      width: 1200px;
+      height: 1500px;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(37, 99, 235, 0.16), transparent 44%),
+        radial-gradient(circle at 86% 84%, rgba(13, 148, 136, 0.14), transparent 46%),
+        linear-gradient(180deg, #0b1220 0%, #0f172a 48%, #0c1424 100%);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* 4-color top bar */
+    .top-bar-colors {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 10px;
+      flex-shrink: 0;
+    }
+    .top-bar-colors .c1 { background: #2563eb; }
+    .top-bar-colors .c2 { background: #0d9488; }
+    .top-bar-colors .c3 { background: #4f46e5; }
+    .top-bar-colors .c4 { background: #64748b; }
+
+    /* Header */
+    .header {
+      padding: 28px 42px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      color: #ffffff;
+    }
+    .subtitle {
+      margin: 7px 0 0;
+      font-family: "Georgia", "Iowan Old Style", serif;
+      font-style: italic;
+      font-size: 21px;
+      color: #34d399;
+      font-weight: 400;
+    }
+    .header-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 7px;
+      font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+      font-size: 13px;
+    }
+    .pill {
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 6px;
+      padding: 6px 12px;
+      color: #e2e8f0;
+    }
+    .pill strong { color: #38bdf8; }
+
+    /* 2x2 Quadrant Grid for all 20 Papers */
+    .grid {
+      flex: 1;
+      padding: 22px 42px 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .quad {
+      background: rgba(17, 27, 46, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-top: 5px solid #2563eb;
+      border-radius: 10px;
+      padding: 18px 20px 14px;
+      display: flex;
+      flex-direction: column;
+    }
+    .quad.q2 { border-top-color: #0d9488; }
+    .quad.q3 { border-top-color: #6366f1; }
+    .quad.q4 { border-top-color: #f59e0b; }
+
+    .quad-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .quad-title {
+      font-size: 17px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+    }
+    .quad-tag {
+      font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: #60a5fa;
+    }
+    .quad.q2 .quad-tag { color: #34d399; }
+    .quad.q3 .quad-tag { color: #a5b4fc; }
+    .quad.q4 .quad-tag { color: #fbbf24; }
+
+    .paper-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 9px;
+    }
+
+    .paper-item {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+    .paper-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .p-num {
+      font-family: "Georgia", serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #60a5fa;
+    }
+    .quad.q2 .p-num { color: #34d399; }
+    .quad.q3 .p-num { color: #a5b4fc; }
+    .quad.q4 .p-num { color: #fbbf24; }
+
+    .p-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .p-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .p-id {
+      font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+      font-size: 11.5px;
+      color: #94a3b8;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .p-summary {
+      margin: 0;
+      font-size: 13.2px;
+      line-height: 1.38;
+      color: #cbd5e1;
+    }
+    .p-summary strong {
+      color: #f8fafc;
+      font-weight: 700;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 18px 42px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(9, 14, 26, 0.85);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .footer-author {
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+    .footer-author span {
+      color: #94a3b8;
+      font-weight: 400;
+    }
+    .footer-link {
+      color: #38bdf8;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+<div class="poster">
+  <div class="top-bar-colors">
+    <div class="c1"></div><div class="c2"></div><div class="c3"></div><div class="c4"></div>
+  </div>
+
+  <header class="header">
+    <div>
+      <div class="eyebrow">Open-Source AI / LLM Engineering Cheat Sheet</div>
+      <h1>TOP 20 LLM RESEARCH PAPERS</h1>
+      <p class="subtitle">Key Findings, Verified arXiv Links &amp; Official Codebases (2025–2026)</p>
+    </div>
+    <div class="header-badges">
+      <div class="pill"><strong>20</strong> Verified arXiv Papers</div>
+      <div class="pill"><strong>Free</strong> 20-Page Visual PDF + Repos</div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- PART 1 -->
+    <section class="quad q1">
+      <div class="quad-head">
+        <span class="quad-title">1 · Reasoning &amp; Test-Time RL</span>
+        <span class="quad-tag">PAPERS 01–05</span>
+      </div>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <span class="p-num">01</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a><a class="p-id" href="https://arxiv.org/abs/2501.12948">arXiv:2501.12948</a></div>
+            <p class="p-summary">Pure GRPO RL unlocks self-verification &amp; long CoT; distilled dense models beat RL-from-scratch baselines.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">02</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.12599">Kimi k1.5</a><a class="p-id" href="https://arxiv.org/abs/2501.12599">arXiv:2501.12599</a></div>
+            <p class="p-summary">Scales RL across <strong>128K context</strong> without MCTS + long-to-short CoT compression for fast inference.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">03</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.19393">s1: Simple Test-Time Scaling</a><a class="p-id" href="https://arxiv.org/abs/2501.19393">arXiv:2501.19393</a></div>
+            <p class="p-summary">Only <strong>1,000 curated traces</strong> + decoding budget forcing (<code>"Wait"</code>) surpasses o1-preview on MATH/AIME24.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">04</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2502.03387">LIMO: Less is More</a><a class="p-id" href="https://arxiv.org/abs/2502.03387">arXiv:2502.03387</a></div>
+            <p class="p-summary">Just <strong>817 curated examples</strong> elicit strong math reasoning from base weights—quality beats volume 100x.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">05</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2503.14476">DAPO (Open RL at Scale)</a><a class="p-id" href="https://arxiv.org/abs/2503.14476">arXiv:2503.14476</a></div>
+            <p class="p-summary">4 GRPO stability fixes (Clip-Higher, Dynamic Sampling, Token Loss) hit <strong>50 on AIME24</strong> in half the steps.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="quad q2">
+      <div class="quad-head">
+        <span class="quad-title">2 · Frontier Models &amp; Architectures</span>
+        <span class="quad-tag">PAPERS 06–10</span>
+      </div>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <span class="p-num">06</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2412.19437">DeepSeek-V3</a><a class="p-id" href="https://arxiv.org/abs/2412.19437">arXiv:2412.19437</a></div>
+            <p class="p-summary"><strong>671B MoE (37B active)</strong> + MLA KV-compression + native FP8 trained on 14.8T tokens for ~$5.6M compute.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">07</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2505.09388">Qwen3 Technical Report</a><a class="p-id" href="https://arxiv.org/abs/2505.09388">arXiv:2505.09388</a></div>
+            <p class="p-summary">Unified <strong>thinking &amp; fast modes</strong> (0.6B–235B) with dynamic thinking budget across 119 languages (Apache 2.0).</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">08</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2503.19786">Gemma 3 Technical Report</a><a class="p-id" href="https://arxiv.org/abs/2503.19786">arXiv:2503.19786</a></div>
+            <p class="p-summary">1B–27B multimodal + 128K context via <strong>5:1 local-to-global attention</strong>, slashing single-GPU KV memory.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">09</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.00663">Titans (Test-Time Memory)</a><a class="p-id" href="https://arxiv.org/abs/2501.00663">arXiv:2501.00663</a></div>
+            <p class="p-summary">Surprise-driven neural long-term memory updates weights at inference, scaling past <strong>2M+ token contexts</strong>.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">10</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2502.11089">Native Sparse Attention (NSA)</a><a class="p-id" href="https://arxiv.org/abs/2502.11089">arXiv:2502.11089</a></div>
+            <p class="p-summary">Hardware-aligned trainable sparse attention delivering <strong>9x–11x decoding speedup</strong> at 64K context.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="quad q3">
+      <div class="quad-head">
+        <span class="quad-title">3 · AI Agents &amp; Cognitive Memory</span>
+        <span class="quad-tag">PAPERS 11–15</span>
+      </div>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <span class="p-num">11</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2503.09516">Search-R1</a><a class="p-id" href="https://arxiv.org/abs/2503.09516">arXiv:2503.09516</a></div>
+            <p class="p-summary">RL teaches agents when to call search engines using retrieved-token loss masking (<strong>+20–40%</strong> multi-hop QA).</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">12</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2502.14802">HippoRAG 2</a><a class="p-id" href="https://arxiv.org/abs/2502.14802">arXiv:2502.14802</a></div>
+            <p class="p-summary">Combines dense passages + schema-less knowledge graph <strong>Personalized PageRank</strong> for associative memory.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">13</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2502.12110">A-MEM: Agentic Memory</a><a class="p-id" href="https://arxiv.org/abs/2502.12110">arXiv:2502.12110</a></div>
+            <p class="p-summary">Zettelkasten-style atomic notes that dynamically link and evolve past memories as new facts arrive.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">14</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2507.07957">MIRIX Multi-Agent Memory</a><a class="p-id" href="https://arxiv.org/abs/2507.07957">arXiv:2507.07957</a></div>
+            <p class="p-summary">6 typed memory stores (Episodic, Semantic, Procedural...) cut multimodal storage by <strong>99.9%</strong> vs. raw frames.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">15</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2407.16741">OpenHands Platform &amp; SDK</a><a class="p-id" href="https://arxiv.org/abs/2407.16741">arXiv:2407.16741</a></div>
+            <p class="p-summary">Open sandboxed event-stream architecture &amp; SDK for software engineering agents on SWE-bench.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="quad q4">
+      <div class="quad-head">
+        <span class="quad-title">4 · Multimodal, Diffusion &amp; Safety</span>
+        <span class="quad-tag">PAPERS 16–20</span>
+      </div>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <span class="p-num">16</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2508.15260">DeepConf (Meta AI)</a><a class="p-id" href="https://arxiv.org/abs/2508.15260">arXiv:2508.15260</a></div>
+            <p class="p-summary">Prunes low-confidence reasoning traces early at inference—cutting generated tokens by up to <strong>84.7%</strong>.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">17</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2511.21631">Qwen3-VL</a><a class="p-id" href="https://arxiv.org/abs/2511.21631">arXiv:2511.21631</a></div>
+            <p class="p-summary">Native <strong>256K VLM</strong> with Interleaved-MRoPE &amp; DeepStack ViT fusion—strong vision with zero text erosion.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">18</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2502.09992">LLaDA (Diffusion LLM)</a><a class="p-id" href="https://arxiv.org/abs/2502.09992">arXiv:2502.09992</a></div>
+            <p class="p-summary">8B masked diffusion LLM rivals Llama 3 8B while overcoming the reversal curse via bidirectional unmasking.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">19</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.00656">2 OLMo 2 Furious (AI2)</a><a class="p-id" href="https://arxiv.org/abs/2501.00656">arXiv:2501.00656</a></div>
+            <p class="p-summary">Fully open 7B–32B weights, data mixtures, code &amp; stability fixes (QK-norm, z-loss) eliminating loss spikes.</p>
+          </div>
+        </li>
+        <li class="paper-item">
+          <span class="p-num">20</span>
+          <div>
+            <div class="p-top"><a class="p-name" href="https://arxiv.org/abs/2501.18837">Constitutional Classifiers</a><a class="p-id" href="https://arxiv.org/abs/2501.18837">arXiv:2501.18837</a></div>
+            <p class="p-summary">Decoupled safety classifiers block <strong>95%+ of universal jailbreaks</strong> across 3,000+ red-team hours (~0.38% refusal delta).</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-author">Author: Mohammed Alshayeb &nbsp;<span>· mshayeb@gmail.com</span></div>
+    <a class="footer-link" href="https://github.com/mshayeb/awesome-llm-papers-2026">https://github.com/mshayeb/awesome-llm-papers-2026</a>
+  </footer>
+</div>
+</body>
+</html>
