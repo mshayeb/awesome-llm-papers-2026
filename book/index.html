@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026) — Mohammed Alshayeb</title>
+  <meta name="author" content="Mohammed Alshayeb (mshayeb@gmail.com)" />
+  <link rel="stylesheet" href="styles/book.css" />
+</head>
+<body>
+<div class="book-shell">
+
+  <!-- ==================== SIDEBAR TOC (Screen Only) ==================== -->
+  <aside class="toc-sidebar" aria-label="Handbook Table of Contents">
+    <div class="toc-brand">
+      <p class="toc-brand-title">Top 20 LLM Papers</p>
+      <p class="toc-brand-sub">Essential AI, LLM &amp; ML Research Digest (2025–2026)</p>
+      <p class="toc-brand-author">Mohammed Alshayeb · <a href="mailto:mshayeb@gmail.com">mshayeb@gmail.com</a></p>
+      <p class="toc-brand-author" style="margin-top: 4px;"><a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener" style="color: #38bdf8;">https://github.com/mshayeb/awesome-llm-papers-2026 ↗</a></p>
+    </div>
+    <div class="toc-actions">
+      <button id="btn-print-pdf" class="btn-print" type="button">Print / Save PDF</button>
+    </div>
+
+    <div class="toc-group-label">Overview</div>
+    <ul class="toc-list">
+      <li><a href="#cover">Cover</a></li>
+      <li><a href="#landscape">2025–2026 Research Landscape</a></li>
+    </ul>
+
+    <div class="toc-group-label blue">Part 1 — Reasoning &amp; RL</div>
+    <ul class="toc-list">
+      <li><a href="#part1">Part 1 Opener (Papers 1–5)</a></li>
+      <li><a href="#p1-2">1. DeepSeek-R1 · 2. Kimi k1.5</a></li>
+      <li><a href="#p3-4">3. s1 · 4. LIMO</a></li>
+      <li><a href="#p5">5. DAPO · Part 1 Takeaways</a></li>
+    </ul>
+
+    <div class="toc-group-label teal">Part 2 — Models &amp; Architectures</div>
+    <ul class="toc-list">
+      <li><a href="#part2">Part 2 Opener (Papers 6–10)</a></li>
+      <li><a href="#p6-7">6. DeepSeek-V3 · 7. Qwen3</a></li>
+      <li><a href="#p8-9">8. Gemma 3 · 9. Titans</a></li>
+      <li><a href="#p10">10. NSA · Part 2 Takeaways</a></li>
+    </ul>
+
+    <div class="toc-group-label indigo">Part 3 — Agents &amp; Memory</div>
+    <ul class="toc-list">
+      <li><a href="#part3">Part 3 Opener (Papers 11–15)</a></li>
+      <li><a href="#p11-12">11. Search-R1 · 12. HippoRAG 2</a></li>
+      <li><a href="#p13-14">13. A-MEM · 14. MIRIX</a></li>
+      <li><a href="#p15">15. OpenHands · Part 3 Takeaways</a></li>
+    </ul>
+
+    <div class="toc-group-label slate">Part 4 — Multimodal, Diffusion &amp; Safety</div>
+    <ul class="toc-list">
+      <li><a href="#part4">Part 4 Opener (Papers 16–20)</a></li>
+      <li><a href="#p16-17">16. DeepConf · 17. Qwen3-VL</a></li>
+      <li><a href="#p18-19">18. LLaDA · 19. OLMo 2</a></li>
+      <li><a href="#p20">20. Constitutional Classifiers</a></li>
+    </ul>
+
+    <div class="toc-group-label">Quick Reference</div>
+    <ul class="toc-list">
+      <li><a href="#index-1">Master Index (Papers 1–10)</a></li>
+      <li><a href="#index-2">Master Index (Papers 11–20)</a></li>
+    </ul>
+  </aside>
+
+  <!-- ==================== MAIN SPREADS ==================== -->
+  <main class="book-main">
+
+    <!-- COVER SPREAD -->
+    <section id="cover" class="spread spread-cover">
+      <div class="cover-bars"><div class="b1"></div><div class="b2"></div><div class="b3"></div><div class="b4"></div></div>
+      <div class="cover-top-bar">
+        <div class="cover-top-author">Author: Mohammed Alshayeb &nbsp;<span>· <a href="mailto:mshayeb@gmail.com">mshayeb@gmail.com</a></span></div>
+        <a class="cover-top-repo" href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a>
+      </div>
+      <div class="cover-body">
+        <div class="cover-eyebrow">A Visual Research Digest for AI &amp; ML Engineers</div>
+        <h1 class="cover-title">
+          TOP 20 LLM PAPERS
+          <span>verified arXiv breakthroughs, findings, and official codebases (2025–2026)</span>
+        </h1>
+        <div class="cover-rule"></div>
+        <p class="cover-desc">
+          Skip 800 pages of dense appendices. This handbook distills the 20 most influential AI, LLM, and ML
+          papers from arXiv into crisp visual cards—pairing each paper's core method, quantitative results,
+          engineering takeaway, and official GitHub codebase link.
+        </p>
+        <div class="cover-meta">
+          <a class="cover-pill" href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener"><strong>REPO:</strong> https://github.com/mshayeb/awesome-llm-papers-2026</a>
+          <span class="cover-pill"><strong>PAPERS:</strong> 20 Verified arXiv Studies</span>
+          <span class="cover-pill"><strong>CODEBASES:</strong> Direct Official GitHub Links</span>
+        </div>
+      </div>
+      <div class="cover-bars"><div class="b1"></div><div class="b2"></div><div class="b3"></div><div class="b4"></div></div>
+    </section>
+
+    <!-- LANDSCAPE INFOGRAPHIC -->
+    <section id="landscape" class="spread spread-dark">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Overview — Four Paradigm Shifts (2025–2026)</span>
+          <span class="spread-page-num">p. 02</span>
+        </div>
+        <h2>What Changed in AI &amp; LLM Research</h2>
+        <p class="lead">
+          Pre-training scale alone is no longer the whole story. The 20 landmark papers in this digest map the four
+          major engineering shifts defining modern AI systems—every paper verified on <code>arxiv.org</code>.
+        </p>
+
+        <div class="quad-grid">
+          <div class="dark-card">
+            <div class="dark-card-tag">PART 1 · PAPERS 01–05 · COBALT BLUE</div>
+            <h4>Reasoning &amp; Test-Time Scaling</h4>
+            <p>Pure outcome-reward RL (<strong>DeepSeek-R1</strong>, <strong>Kimi k1.5</strong>, <strong>DAPO</strong>) and tiny curated trace sets (<strong>s1</strong>, <strong>LIMO</strong>) proved that scaling inference compute rivals scaling model size.</p>
+          </div>
+          <div class="dark-card c2">
+            <div class="dark-card-tag">PART 2 · PAPERS 06–10 · EMERALD TEAL</div>
+            <h4>Frontier Open Weights &amp; Sparse Memory</h4>
+            <p>MoE + MLA (<strong>DeepSeek-V3</strong>), unified thinking/chat (<strong>Qwen3</strong>), local-global attention (<strong>Gemma 3</strong>), test-time memory (<strong>Titans</strong>), and hardware-aligned sparse kernels (<strong>NSA</strong>).</p>
+          </div>
+          <div class="dark-card c3">
+            <div class="dark-card-tag">PART 3 · PAPERS 11–15 · SOFT INDIGO</div>
+            <h4>Agentic Search, Memory &amp; Coding</h4>
+            <p>Moving past flat vector RAG into RL search agents (<strong>Search-R1</strong>), graph &amp; Zettelkasten memory (<strong>HippoRAG 2</strong>, <strong>A-MEM</strong>, <strong>MIRIX</strong>), and sandboxed coding platforms (<strong>OpenHands</strong>).</p>
+          </div>
+          <div class="dark-card c4">
+            <div class="dark-card-tag">PART 4 · PAPERS 16–20 · STEEL SLATE</div>
+            <h4>Efficiency, Multimodal, Diffusion &amp; Safety</h4>
+            <p>Confidence-pruned thinking (<strong>DeepConf</strong>), 256K native VLMs (<strong>Qwen3-VL</strong>), masked diffusion LLMs (<strong>LLaDA</strong>), fully open training (<strong>OLMo 2</strong>), and <strong>Constitutional Classifiers</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== PART 1: REASONING & RL ==================== -->
+    <section id="part1" class="spread spread-opener theme-blue">
+      <div class="opener-badge">
+        <div>
+          <div class="opener-part-tag">Part 1 · Papers 01–05</div>
+          <div class="opener-num">1</div>
+          <h2 class="opener-title">Reasoning &amp; Test-Time Scaling</h2>
+        </div>
+        <ul class="opener-agenda">
+          <li>DeepSeek-R1 &amp; Kimi k1.5 (RL at scale)</li>
+          <li>s1 &amp; LIMO (1,000-example scaling)</li>
+          <li>DAPO (open reproducible RL system)</li>
+        </ul>
+      </div>
+      <div class="opener-right">
+        <div>
+          <p class="opener-lead">
+            The defining breakthrough of 2025–2026: models that think before answering. By combining verifiable
+            reinforcement learning rewards with inference-time budget control, open-weight models caught up to
+            frontier proprietary reasoners in months.
+          </p>
+        </div>
+        <div class="opener-preview">
+          <div class="opener-preview-label">Core Engineering Shift</div>
+          <p>Move from static single-pass generation to verifiable outcome-reward RL, long-to-short CoT distillation, and controllable decoding budgets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAPERS 1 & 2 -->
+    <section id="p1-2" class="spread spread-reference theme-blue">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 1 — Reasoning &amp; Test-Time Scaling</span>
+          <span class="spread-page-num">p. 04</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">01</span>
+              <span class="paper-org">DeepSeek-AI · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.12948" target="_blank" rel="noopener">arXiv:2501.12948 ↗</a>
+              <a class="badge-code" href="https://github.com/deepseek-ai/DeepSeek-R1" target="_blank" rel="noopener">GitHub: deepseek-ai/DeepSeek-R1 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Trained <strong>DeepSeek-R1-Zero</strong> via pure large-scale RL (GRPO) with rule-based accuracy/format rewards—no SFT cold start—then added a small cold-start SFT + multi-stage RL pipeline for readable reasoning and distilled traces into 1.5B–70B dense checkpoints.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Self-verification, reflection, and extended chain-of-thought emerge spontaneously from RL alone. Distilled 32B/70B models matched or beat larger RL-from-scratch baselines on AIME 2024 and MATH-500.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Use verifiable outcome rewards for frontier training, and distill strong teacher traces when deploying compact local reasoners.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">02</span>
+              <span class="paper-org">Moonshot AI · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">Kimi k1.5: Scaling Reinforcement Learning with LLMs</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.12599" target="_blank" rel="noopener">arXiv:2501.12599 ↗</a>
+              <a class="badge-code" href="https://github.com/MoonshotAI/Kimi-k1.5" target="_blank" rel="noopener">GitHub: MoonshotAI/Kimi-k1.5 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Scaled online policy-mirror-descent RL across a <strong>128K context window</strong> without complex Monte Carlo Tree Search, value functions, or process reward models, paired with explicit <strong>long-to-short CoT compression</strong>.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Demonstrated smooth reasoning accuracy gains as RL context length scales, while length-penalized short-CoT variants retained frontier math/coding performance at dramatically lower inference latency.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Simple policy optimization + long-context rollouts + length penalties beats brittle tree-search scaffolding in production.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPERS 3 & 4 -->
+    <section id="p3-4" class="spread spread-reference theme-blue">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 1 — Reasoning &amp; Test-Time Scaling</span>
+          <span class="spread-page-num">p. 05</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">03</span>
+              <span class="paper-org">Stanford / UW · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">s1: Simple test-time scaling</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.19393" target="_blank" rel="noopener">arXiv:2501.19393 ↗</a>
+              <a class="badge-code" href="https://github.com/simplescaling/s1" target="_blank" rel="noopener">GitHub: simplescaling/s1 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Curated <strong>s1K</strong>—just 1,000 difficult, diverse, high-quality reasoning traces—to fine-tune <code>Qwen2.5-32B-Instruct</code> in 26 minutes, paired with <strong>budget forcing</strong> (appending <code>"Wait"</code> to extend thinking or terminating early at a token cap).</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p><code>s1-32B</code> surpassed <code>o1-preview</code> on competition math benchmarks (MATH and AIME24), showing that controlled decoding-time reflection yields monotonic accuracy gains as budget grows.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Budget forcing gives engineers an exact knob to trade latency for accuracy at inference time—with zero RL cluster required.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">04</span>
+              <span class="paper-org">GAIR-NLP / SJTU · Feb 2025</span>
+            </div>
+            <h3 class="paper-title">LIMO: Less is More for Reasoning</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2502.03387" target="_blank" rel="noopener">arXiv:2502.03387 ↗</a>
+              <a class="badge-code" href="https://github.com/GAIR-NLP/LIMO" target="_blank" rel="noopener">GitHub: GAIR-NLP/LIMO ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Tested the <strong>Less-Is-More Reasoning Hypothesis</strong> by selecting only <strong>817 carefully engineered reasoning demonstrations</strong> designed to elicit structured problem decomposition already latent in pre-trained weights.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Outperformed models trained on 100x more reasoning traces across AIME24, MATH500, and out-of-distribution benchmarks, proving dataset curation quality dominates sheer sample volume.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Before scaling synthetic fine-tuning to 100K rows, invest in 500–1,000 gold-standard, step-verified exemplars.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPER 5 + PART 1 SUMMARY -->
+    <section id="p5" class="spread spread-reference theme-blue">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 1 — Paper 05 &amp; Part 1 Synthesis</span>
+          <span class="spread-page-num">p. 06</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">05</span>
+              <span class="paper-org">ByteDance Seed / Tsinghua · Mar 2025</span>
+            </div>
+            <h3 class="paper-title">DAPO: An Open-Source LLM Reinforcement Learning System at Scale</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2503.14476" target="_blank" rel="noopener">arXiv:2503.14476 ↗</a>
+              <a class="badge-code" href="https://github.com/BytedTsinghua-SIA/DAPO" target="_blank" rel="noopener">GitHub: BytedTsinghua-SIA/DAPO ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Introduced 4 targeted fixes to GRPO inside the open <code>verl</code> RL framework: <strong>Clip-Higher</strong> (prevents entropy collapse), <strong>Dynamic Sampling</strong> (drops zero-gradient groups), <strong>Token-Level Policy Gradient Loss</strong>, and <strong>Overlong Reward Shaping</strong>.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Achieved <strong>50 points on AIME 2024</strong> from <code>Qwen2.5-32B</code> in ~50% fewer training steps than DeepSeek-R1-Zero reproductions, closing the open-source RL reproducibility gap.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> If your team runs GRPO/RLVR in production, adopt DAPO's four stability patches from day one.
+            </div>
+          </article>
+
+          <article class="paper-card" style="background: var(--part-blue-dark); color: #fff; border-top-color: var(--cyan);">
+            <div class="paper-top">
+              <span class="paper-num" style="color: #fff;">Part 1</span>
+              <span class="paper-org" style="background: rgba(255,255,255,0.16); color: #fff;">Key Takeaways</span>
+            </div>
+            <h3 class="paper-title" style="color: #fff; font-family: var(--font-serif); font-size: 1.3rem;">Reasoning &amp; RL Playbook</h3>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>1. Verifiable rewards beat human preference labels</strong> for math, code, and deterministic workflows (DeepSeek-R1, Kimi k1.5).</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>2. Tiny curated datasets (~1K traces)</strong> can unlock latent reasoning without an RL cluster (s1, LIMO).</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>3. Stabilize RL at scale</strong> with DAPO's Clip-Higher, Dynamic Sampling, and Token-Level loss.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>4. Control latency</strong> via budget forcing (s1) or long-to-short CoT compression (Kimi k1.5).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== PART 2: MODELS & ARCHITECTURES ==================== -->
+    <section id="part2" class="spread spread-opener theme-teal">
+      <div class="opener-badge">
+        <div>
+          <div class="opener-part-tag">Part 2 · Papers 06–10</div>
+          <div class="opener-num">2</div>
+          <h2 class="opener-title">Frontier Models &amp; Architectures</h2>
+        </div>
+        <ul class="opener-agenda">
+          <li>DeepSeek-V3 &amp; Qwen3 (MoE + unified thinking)</li>
+          <li>Gemma 3 (compact 128K multimodal)</li>
+          <li>Titans &amp; NSA (memory + sparse kernels)</li>
+        </ul>
+      </div>
+      <div class="opener-right">
+        <div>
+          <p class="opener-lead">
+            Efficiency became the new frontier. Sparse Mixture-of-Experts, compressed KV-cache attention,
+            hybrid thinking budgets, and hardware-aligned sparse kernels slashed inference costs by up to 10x.
+          </p>
+        </div>
+        <div class="opener-preview">
+          <div class="opener-preview-label">Core Engineering Shift</div>
+          <p>Co-design attention and memory with GPU hardware (MLA, 5:1 local-global windows, Triton sparse kernels, and test-time neural memory).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAPERS 6 & 7 -->
+    <section id="p6-7" class="spread spread-reference theme-teal">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 2 — Frontier Open Models &amp; Architectures</span>
+          <span class="spread-page-num">p. 08</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">06</span>
+              <span class="paper-org">DeepSeek-AI · Dec 2024</span>
+            </div>
+            <h3 class="paper-title">DeepSeek-V3 Technical Report</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2412.19437" target="_blank" rel="noopener">arXiv:2412.19437 ↗</a>
+              <a class="badge-code" href="https://github.com/deepseek-ai/DeepSeek-V3" target="_blank" rel="noopener">GitHub: deepseek-ai/DeepSeek-V3 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p><strong>671B MoE (37B active)</strong> trained on 14.8T tokens with <strong>Multi-head Latent Attention (MLA)</strong>, auxiliary-loss-free expert load balancing, Multi-Token Prediction (MTP), and native FP8 mixed-precision training.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Matched leading closed models in ~2.788M H800 GPU hours (~$5.6M training compute) with zero irrecoverable loss spikes, proving extreme hardware-software co-design efficiency.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> MLA KV-compression + sparse MoE + FP8 is the modern blueprint for affordable frontier-scale serving.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">07</span>
+              <span class="paper-org">Alibaba Qwen Team · May 2025</span>
+            </div>
+            <h3 class="paper-title">Qwen3 Technical Report</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2505.09388" target="_blank" rel="noopener">arXiv:2505.09388 ↗</a>
+              <a class="badge-code" href="https://github.com/QwenLM/Qwen3" target="_blank" rel="noopener">GitHub: QwenLM/Qwen3 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Unified <strong>thinking mode</strong> (deep step-by-step reasoning) and <strong>non-thinking mode</strong> (fast direct responses) inside one Apache 2.0 family spanning <strong>0.6B to 235B</strong> dense and MoE checkpoints.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Expanded multilingual coverage to <strong>119 languages</strong> and introduced a controllable thinking budget, achieving leading open-weight performance across coding, math, and agentic tool calling.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Deploy one unified model endpoint and toggle thinking tokens dynamically per request complexity.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPERS 8 & 9 -->
+    <section id="p8-9" class="spread spread-reference theme-teal">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 2 — Frontier Open Models &amp; Architectures</span>
+          <span class="spread-page-num">p. 09</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">08</span>
+              <span class="paper-org">Google DeepMind · Mar 2025</span>
+            </div>
+            <h3 class="paper-title">Gemma 3 Technical Report</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2503.19786" target="_blank" rel="noopener">arXiv:2503.19786 ↗</a>
+              <a class="badge-code" href="https://github.com/google-gemini/gemma_pytorch" target="_blank" rel="noopener">GitHub: google-gemini/gemma_pytorch ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Compact <strong>1B–27B multimodal models</strong> supporting <strong>128K context</strong> using a <strong>5:1 interleaved local-to-global attention ratio</strong> (1024-token sliding window) plus SigLIP vision encoding and distillation.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Dramatically cut KV-cache memory explosion on long prompts, letting a 27B multimodal model run on a single workstation GPU while rivaling much larger models on human preference benchmarks.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Interleaved local/global attention is the simplest architectural win for long-context single-GPU deployment.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">09</span>
+              <span class="paper-org">Google Research · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">Titans: Learning to Memorize at Test Time</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.00663" target="_blank" rel="noopener">arXiv:2501.00663 ↗</a>
+              <span class="badge-nocode">No official Google repo (paper spec)</span>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Introduced a <strong>deep neural long-term memory module</strong> that updates its own parameters during inference using a gradient-based "surprise" metric combined with momentum and an adaptive forgetting gate.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Outperformed standard Transformers and modern linear-recurrence models on language modeling, genomics, and <strong>2M+ token Needle-in-a-Haystack</strong> retrieval benchmarks.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Test-time parameter memory offers a compelling path past quadratic KV-cache limits for multi-million-token streams.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPER 10 + PART 2 SUMMARY -->
+    <section id="p10" class="spread spread-reference theme-teal">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 2 — Paper 10 &amp; Part 2 Synthesis</span>
+          <span class="spread-page-num">p. 10</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">10</span>
+              <span class="paper-org">DeepSeek-AI · Feb 2025</span>
+            </div>
+            <h3 class="paper-title">Native Sparse Attention (NSA): Hardware-Aligned and Natively Trainable Sparse Attention</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2502.11089" target="_blank" rel="noopener">arXiv:2502.11089 ↗</a>
+              <a class="badge-code" href="https://github.com/fla-org/native-sparse-attention" target="_blank" rel="noopener">Open Kernel: fla-org/native-sparse-attention ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Fuses <strong>three parallel attention branches</strong>—coarse token compression, fine-grained block selection, and a local sliding window—aligned directly with GPU Tensor Core memory access patterns.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Delivered up to <strong>9x–11x decoding speedup and 6x–9x prefill/backward speedup at 64K context</strong> while matching or exceeding full-attention quality across reasoning and long-context benchmarks.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Train sparse attention end-to-end with GPU-friendly block layouts instead of applying lossy post-hoc KV pruning.
+            </div>
+          </article>
+
+          <article class="paper-card" style="background: var(--part-teal-dark); color: #fff; border-top-color: var(--mint);">
+            <div class="paper-top">
+              <span class="paper-num" style="color: #fff;">Part 2</span>
+              <span class="paper-org" style="background: rgba(255,255,255,0.16); color: #fff;">Key Takeaways</span>
+            </div>
+            <h3 class="paper-title" style="color: #fff; font-family: var(--font-serif); font-size: 1.3rem;">Architecture &amp; Serving Playbook</h3>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>1. Sparse MoE is the default</strong> for frontier quality per dollar (DeepSeek-V3 37B active, Qwen3 MoE).</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>2. Attack KV-cache bandwidth first:</strong> MLA (DeepSeek-V3), 5:1 local-global windows (Gemma 3), and NSA kernels.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>3. Unify fast &amp; deep modes</strong> (Qwen3) so one deployment serves both chat and hard reasoning.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>4. Watch test-time neural memory</strong> (Titans) for 2M+ token continual streaming workloads.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== PART 3: AGENTS & MEMORY ==================== -->
+    <section id="part3" class="spread spread-opener theme-indigo">
+      <div class="opener-badge">
+        <div>
+          <div class="opener-part-tag">Part 3 · Papers 11–15</div>
+          <div class="opener-num">3</div>
+          <h2 class="opener-title">AI Agents &amp; Cognitive Memory</h2>
+        </div>
+        <ul class="opener-agenda">
+          <li>Search-R1 (RL tool &amp; search calling)</li>
+          <li>HippoRAG 2, A-MEM &amp; MIRIX (memory)</li>
+          <li>OpenHands (coding agent platform)</li>
+        </ul>
+      </div>
+      <div class="opener-right">
+        <div>
+          <p class="opener-lead">
+            Flat vector RAG breaks on multi-hop reasoning and long-horizon tasks. These five papers show how agents
+            learn to query live search engines via RL, maintain structured episodic/semantic memory, and operate
+            safely inside sandboxed developer environments.
+          </p>
+        </div>
+        <div class="opener-preview">
+          <div class="opener-preview-label">Core Engineering Shift</div>
+          <p>Replace passive chunk retrieval with agentic search loops, graph/Zettelkasten memory evolution, and event-stream tool sandboxes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAPERS 11 & 12 -->
+    <section id="p11-12" class="spread spread-reference theme-indigo">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 3 — AI Agents &amp; Cognitive Memory</span>
+          <span class="spread-page-num">p. 12</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">11</span>
+              <span class="paper-org">UIUC / Jin et al. · Mar 2025</span>
+            </div>
+            <h3 class="paper-title">Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2503.09516" target="_blank" rel="noopener">arXiv:2503.09516 ↗</a>
+              <a class="badge-code" href="https://github.com/PeterGriffinJin/Search-R1" target="_blank" rel="noopener">GitHub: PeterGriffinJin/Search-R1 ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Trained LLMs with PPO/GRPO to interleave internal reasoning with live search queries, introducing <strong>retrieved-token loss masking</strong> so RL updates only the model's generated tokens—not external search text.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Boosted multi-hop QA performance by <strong>+20% to +40%</strong> over strong RAG and prompt-based baselines across seven QA benchmarks (HotpotQA, 2Wiki, Musique, Bamboogle).</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Always mask tool/environment output tokens during agentic RL training to keep policy gradients clean and stable.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">12</span>
+              <span class="paper-org">Ohio State NLP · Feb 2025</span>
+            </div>
+            <h3 class="paper-title">HippoRAG 2: From RAG to Memory — Non-Parametric Continual Learning for LLMs</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2502.14802" target="_blank" rel="noopener">arXiv:2502.14802 ↗</a>
+              <a class="badge-code" href="https://github.com/OSU-NLP-Group/HippoRAG" target="_blank" rel="noopener">GitHub: OSU-NLP-Group/HippoRAG ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Couples a <strong>schema-less knowledge graph</strong> with dense passage embeddings and <strong>Personalized PageRank (PPR)</strong> plus recognition-memory filtering, modeled on human hippocampal indexing.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Outperformed leading dense retrievers and prior graph-RAG systems on associative multi-hop QA while preserving strong single-hop factual recall and continual knowledge updates.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Combine dense passage nodes + entity graph traversal (PPR) when enterprise knowledge spans disconnected docs.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPERS 13 & 14 -->
+    <section id="p13-14" class="spread spread-reference theme-indigo">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 3 — AI Agents &amp; Cognitive Memory</span>
+          <span class="spread-page-num">p. 13</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">13</span>
+              <span class="paper-org">Rutgers / Xu et al. · Feb 2025</span>
+            </div>
+            <h3 class="paper-title">A-MEM: Agentic Memory for LLM Agents</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2502.12110" target="_blank" rel="noopener">arXiv:2502.12110 ↗</a>
+              <a class="badge-code" href="https://github.com/agiresearch/A-mem" target="_blank" rel="noopener">GitHub: agiresearch/A-mem ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Inspired by the <strong>Zettelkasten</strong> method: each new interaction becomes a structured atomic note (context, keywords, tags) that automatically links to related past notes and updates their summaries over time.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Beat static RAG and conversation-buffer baselines on long-term multi-session conversational benchmarks while using far fewer retrieval tokens per turn.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Let agents evolve and re-link old memories as new facts arrive rather than treating memory as an append-only log.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">14</span>
+              <span class="paper-org">Wang &amp; Chen · Jul 2025 / 2026</span>
+            </div>
+            <h3 class="paper-title">MIRIX: Multi-Agent Memory System for LLM-Based Agents</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2507.07957" target="_blank" rel="noopener">arXiv:2507.07957 ↗</a>
+              <a class="badge-code" href="https://github.com/Mirix-AI/MIRIX" target="_blank" rel="noopener">GitHub: Mirix-AI/MIRIX ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Splits agent state across <strong>six typed memory stores</strong>—Core, Episodic, Semantic, Procedural, Resource, and Knowledge Vault—managed by dedicated memory-router and consolidation agents.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Achieved <strong>99.9% storage reduction</strong> compared to raw visual histories while outperforming flat RAG on multimodal ScreenshotVQA and long-form LOCOMO benchmarks (extended in MIRIX-2.0, <code>arXiv:2611.12068</code>).</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Separate episodic, procedural, and semantic stores instead of dumping every agent artifact into one vector table.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPER 15 + PART 3 SUMMARY -->
+    <section id="p15" class="spread spread-reference theme-indigo">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 3 — Paper 15 &amp; Part 3 Synthesis</span>
+          <span class="spread-page-num">p. 14</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">15</span>
+              <span class="paper-org">All Hands AI / CMU · 2024–2025</span>
+            </div>
+            <h3 class="paper-title">OpenHands: An Open Platform &amp; SDK for AI Software Developers as Generalist Agents</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2407.16741" target="_blank" rel="noopener">arXiv:2407.16741 ↗</a>
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2511.03690" target="_blank" rel="noopener">SDK: 2511.03690 ↗</a>
+              <a class="badge-code" href="https://github.com/OpenHands/OpenHands" target="_blank" rel="noopener">GitHub: OpenHands/OpenHands ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Defines a deterministic <strong>event-stream architecture</strong> pairing isolated container sandboxes (shell, editor, browser) with a composable Software Agent SDK for multi-agent delegation and replayable evaluations.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Became the flagship open-source benchmark harness and runtime for software engineering agents on SWE-bench, proving that scaffold ergonomics and safe sandboxing drive massive resolve-rate gains.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Treat agent scaffolds like distributed systems—invest in sandbox isolation, structured event logs, and deterministic replay.
+            </div>
+          </article>
+
+          <article class="paper-card" style="background: var(--part-indigo-dark); color: #fff; border-top-color: var(--violet);">
+            <div class="paper-top">
+              <span class="paper-num" style="color: #fff;">Part 3</span>
+              <span class="paper-org" style="background: rgba(255,255,255,0.16); color: #fff;">Key Takeaways</span>
+            </div>
+            <h3 class="paper-title" style="color: #fff; font-family: var(--font-serif); font-size: 1.3rem;">Agentic Systems Playbook</h3>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>1. Train agents to search interactively</strong> via RL + retrieved-token masking (Search-R1) instead of static one-shot RAG.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>2. Upgrade flat vector stores</strong> to hybrid graph/PPR (HippoRAG 2) or self-evolving linked notes (A-MEM).</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>3. Partition memory by role</strong> (Core, Episodic, Semantic, Procedural in MIRIX) for multimodal persistence.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>4. Sandbox &amp; log every tool call</strong> (OpenHands) so coding agents are safe, auditable, and testable.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== PART 4: MULTIMODAL, DIFFUSION & SAFETY ==================== -->
+    <section id="part4" class="spread spread-opener theme-slate">
+      <div class="opener-badge">
+        <div>
+          <div class="opener-part-tag">Part 4 · Papers 16–20</div>
+          <div class="opener-num">4</div>
+          <h2 class="opener-title">Multimodal, Diffusion &amp; Safety</h2>
+        </div>
+        <ul class="opener-agenda">
+          <li>DeepConf &amp; Qwen3-VL (inference + vision)</li>
+          <li>LLaDA &amp; OLMo 2 (diffusion + open recipes)</li>
+          <li>Constitutional Classifiers (jailbreak defense)</li>
+        </ul>
+      </div>
+      <div class="opener-right">
+        <div>
+          <p class="opener-lead">
+            The final frontier spans inference-time pruning, native 256K vision-language models, non-autoregressive
+            diffusion LLMs, transparent open pre-training recipes, and battle-tested jailbreak defenses.
+          </p>
+        </div>
+        <div class="opener-preview">
+          <div class="opener-preview-label">Core Engineering Shift</div>
+          <p>Cut reasoning tokens without retraining, unify vision + text without language erosion, and decouple safety guardrails from base weights.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAPERS 16 & 17 -->
+    <section id="p16-17" class="spread spread-reference theme-slate">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 4 — Inference Pruning &amp; Multimodal VLMs</span>
+          <span class="spread-page-num">p. 16</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">16</span>
+              <span class="paper-org">Meta AI · Aug 2025</span>
+            </div>
+            <h3 class="paper-title">Deep Think with Confidence (DeepConf)</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2508.15260" target="_blank" rel="noopener">arXiv:2508.15260 ↗</a>
+              <a class="badge-code" href="https://github.com/facebookresearch/deepconf" target="_blank" rel="noopener">GitHub: facebookresearch/deepconf ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Monitors internal token-level log-probability confidence during parallel test-time scaling to <strong>prune low-confidence reasoning traces early</strong> and weight remaining votes—requiring zero extra training.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Reduced generated reasoning tokens by up to <strong>84.7%</strong> while matching or improving accuracy over standard majority voting across AIME 2025 and competition reasoning suites.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Drop-in confidence pruning is an immediate cost win for any production majority-voting or best-of-N pipeline.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">17</span>
+              <span class="paper-org">Alibaba Qwen Team · Nov 2025</span>
+            </div>
+            <h3 class="paper-title">Qwen3-VL Technical Report</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2511.21631" target="_blank" rel="noopener">arXiv:2511.21631 ↗</a>
+              <a class="badge-code" href="https://github.com/QwenLM/Qwen3-VL" target="_blank" rel="noopener">GitHub: QwenLM/Qwen3-VL ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Native <strong>256K-context</strong> vision-language models (2B–235B dense &amp; MoE) combining <strong>Interleaved-MRoPE</strong>, <strong>DeepStack</strong> multi-level ViT feature fusion, textual video timestamps, and square-root loss reweighting.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Set open-weight highs on MMMU, MathVista, document OCR, and GUI grounding while eliminating "language erosion" (keeping text-only capability equal to dedicated LLMs).</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Modern VLMs can serve as both your GUI/document vision backbone and your primary text reasoning engine.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPERS 18 & 19 -->
+    <section id="p18-19" class="spread spread-reference theme-slate">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 4 — Diffusion Language Models &amp; Open Pre-Training</span>
+          <span class="spread-page-num">p. 17</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">18</span>
+              <span class="paper-org">GSAI / Renmin Univ. · Feb 2025</span>
+            </div>
+            <h3 class="paper-title">LLaDA: Large Language Diffusion Models</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2502.09992" target="_blank" rel="noopener">arXiv:2502.09992 ↗</a>
+              <a class="badge-code" href="https://github.com/ML-GSAI/LLaDA" target="_blank" rel="noopener">GitHub: ML-GSAI/LLaDA ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Replaced left-to-right autoregressive next-token prediction with a <strong>masked diffusion Transformer (8B params)</strong> trained from scratch on 2.3T tokens via iterative parallel unmasking.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Matched autoregressive <code>Llama 3 8B</code> on in-context learning, math, and instruction following—while naturally solving the "reversal curse" thanks to bidirectional context modeling.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Masked diffusion LLMs unlock parallel multi-token generation and native infilling—watch closely for ultra-low-latency code editing.
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">19</span>
+              <span class="paper-org">Allen Institute for AI (AI2) · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">2 OLMo 2 Furious</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.00656" target="_blank" rel="noopener">arXiv:2501.00656 ↗</a>
+              <a class="badge-code" href="https://github.com/allenai/OLMo" target="_blank" rel="noopener">GitHub: allenai/OLMo ↗</a>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Fully open <strong>7B, 13B, and 32B</strong> models releasing weights, curated pre-training mixtures, mid-training annealing recipes, RLVR post-training, and exact stability fixes (QK-norm, z-loss, RMSNorm placement).</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Eliminated training loss spikes and matched top open-weight-only models while giving researchers complete visibility into every token and hyperparameter.</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Start here whenever you need a reproducible, legally transparent blueprint for continual pre-training or custom domain models.
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- PAPER 20 + PART 4 SUMMARY -->
+    <section id="p20" class="spread spread-reference theme-slate">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Part 4 — Paper 20 (Safety) &amp; Part 4 Synthesis</span>
+          <span class="spread-page-num">p. 18</span>
+        </div>
+        <div class="papers-pair">
+          <article class="paper-card">
+            <div class="paper-top">
+              <span class="paper-num">20</span>
+              <span class="paper-org">Anthropic · Jan 2025</span>
+            </div>
+            <h3 class="paper-title">Constitutional Classifiers: Defending Against Universal Jailbreaks Across Thousands of Hours of Red Teaming</h3>
+            <div class="paper-meta-links">
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2501.18837" target="_blank" rel="noopener">arXiv:2501.18837 ↗</a>
+              <a class="badge-arxiv" href="https://arxiv.org/abs/2412.16339" target="_blank" rel="noopener">Related: Deliberative Alignment ↗</a>
+              <span class="badge-nocode">No public weights (safety methodology)</span>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Core Method</div>
+              <p>Generated synthetic adversarial and benign training data from natural-language safety constitutions to train fast input/output safeguard classifiers guarding the main LLM in real time.</p>
+            </div>
+            <div class="paper-block">
+              <div class="paper-block-label">Key Findings</div>
+              <p>Blocked <strong>95%+ of universal jailbreak attempts</strong> across 3,000+ hours of expert human red-teaming with only ~0.38% benign over-refusal increase and ~24% compute overhead (complementing OpenAI's <em>Deliberative Alignment</em>).</p>
+            </div>
+            <div class="paper-takeaway">
+              <strong>Engineering Takeaway:</strong> Pair decoupled input/output constitutional classifiers with reasoning-based alignment to update policies without retraining base models.
+            </div>
+          </article>
+
+          <article class="paper-card" style="background: var(--part-slate-dark); color: #fff; border-top-color: var(--amber);">
+            <div class="paper-top">
+              <span class="paper-num" style="color: #fff;">Part 4</span>
+              <span class="paper-org" style="background: rgba(255,255,255,0.16); color: #fff;">Key Takeaways</span>
+            </div>
+            <h3 class="paper-title" style="color: #fff; font-family: var(--font-serif); font-size: 1.3rem;">Production Frontier Playbook</h3>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>1. Cut inference waste immediately</strong> with confidence-based early trace pruning (DeepConf: up to 84.7% fewer tokens).</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>2. Adopt unified long-context VLMs</strong> (Qwen3-VL) for document parsing, video grounding, and GUI agents.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>3. Track non-autoregressive diffusion LLMs</strong> (LLaDA) and open training recipes (OLMo 2) for custom models.</p>
+            </div>
+            <div class="paper-block" style="border-top-color: rgba(255,255,255,0.22);">
+              <p style="color: rgba(255,255,255,0.94);"><strong>4. Layer decoupled safety classifiers</strong> (Constitutional Classifiers) ahead of user-facing deployments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== MASTER INDEX (PAPERS 1–10) ==================== -->
+    <section id="index-1" class="spread spread-background">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Quick Reference — Master Index (Papers 01–10)</span>
+          <span class="spread-page-num">p. 19</span>
+        </div>
+        <h2>Master Index: Reasoning, Models &amp; Architectures</h2>
+        <table class="ref-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Paper</th>
+              <th>Org</th>
+              <th>arXiv</th>
+              <th>Official Codebase</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><td><strong>DeepSeek-R1</strong> (Pure RL Reasoning)</td><td>DeepSeek-AI</td><td><a href="https://arxiv.org/abs/2501.12948" target="_blank" rel="noopener">2501.12948</a></td><td><a href="https://github.com/deepseek-ai/DeepSeek-R1" target="_blank" rel="noopener">deepseek-ai/DeepSeek-R1</a></td></tr>
+            <tr><td>02</td><td><strong>Kimi k1.5</strong> (128K Long-Context RL)</td><td>Moonshot AI</td><td><a href="https://arxiv.org/abs/2501.12599" target="_blank" rel="noopener">2501.12599</a></td><td><a href="https://github.com/MoonshotAI/Kimi-k1.5" target="_blank" rel="noopener">MoonshotAI/Kimi-k1.5</a></td></tr>
+            <tr><td>03</td><td><strong>s1</strong> (1K Traces + Budget Forcing)</td><td>Stanford / UW</td><td><a href="https://arxiv.org/abs/2501.19393" target="_blank" rel="noopener">2501.19393</a></td><td><a href="https://github.com/simplescaling/s1" target="_blank" rel="noopener">simplescaling/s1</a></td></tr>
+            <tr><td>04</td><td><strong>LIMO</strong> (Less Is More — 817 Traces)</td><td>GAIR-NLP</td><td><a href="https://arxiv.org/abs/2502.03387" target="_blank" rel="noopener">2502.03387</a></td><td><a href="https://github.com/GAIR-NLP/LIMO" target="_blank" rel="noopener">GAIR-NLP/LIMO</a></td></tr>
+            <tr><td>05</td><td><strong>DAPO</strong> (Open-Source RL at Scale)</td><td>ByteDance Seed</td><td><a href="https://arxiv.org/abs/2503.14476" target="_blank" rel="noopener">2503.14476</a></td><td><a href="https://github.com/BytedTsinghua-SIA/DAPO" target="_blank" rel="noopener">BytedTsinghua-SIA/DAPO</a></td></tr>
+            <tr><td>06</td><td><strong>DeepSeek-V3</strong> (671B MoE + MLA + FP8)</td><td>DeepSeek-AI</td><td><a href="https://arxiv.org/abs/2412.19437" target="_blank" rel="noopener">2412.19437</a></td><td><a href="https://github.com/deepseek-ai/DeepSeek-V3" target="_blank" rel="noopener">deepseek-ai/DeepSeek-V3</a></td></tr>
+            <tr><td>07</td><td><strong>Qwen3</strong> (Unified Thinking / Non-Thinking)</td><td>Alibaba Qwen</td><td><a href="https://arxiv.org/abs/2505.09388" target="_blank" rel="noopener">2505.09388</a></td><td><a href="https://github.com/QwenLM/Qwen3" target="_blank" rel="noopener">QwenLM/Qwen3</a></td></tr>
+            <tr><td>08</td><td><strong>Gemma 3</strong> (128K + 5:1 Local-Global)</td><td>Google DeepMind</td><td><a href="https://arxiv.org/abs/2503.19786" target="_blank" rel="noopener">2503.19786</a></td><td><a href="https://github.com/google-gemini/gemma_pytorch" target="_blank" rel="noopener">google-gemini/gemma_pytorch</a></td></tr>
+            <tr><td>09</td><td><strong>Titans</strong> (Test-Time Neural Memory)</td><td>Google Research</td><td><a href="https://arxiv.org/abs/2501.00663" target="_blank" rel="noopener">2501.00663</a></td><td><em>Paper specification only</em></td></tr>
+            <tr><td>10</td><td><strong>Native Sparse Attention (NSA)</strong></td><td>DeepSeek-AI</td><td><a href="https://arxiv.org/abs/2502.11089" target="_blank" rel="noopener">2502.11089</a></td><td><a href="https://github.com/fla-org/native-sparse-attention" target="_blank" rel="noopener">fla-org/native-sparse-attention</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+    <!-- ==================== MASTER INDEX (PAPERS 11–20) ==================== -->
+    <section id="index-2" class="spread spread-background">
+      <div class="spread-inner">
+        <div class="spread-header">
+          <span class="spread-kicker">Quick Reference — Master Index (Papers 11–20)</span>
+          <span class="spread-page-num">p. 20</span>
+        </div>
+        <h2>Master Index: Agents, Memory, Multimodal &amp; Safety</h2>
+        <table class="ref-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Paper</th>
+              <th>Org</th>
+              <th>arXiv</th>
+              <th>Official Codebase</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>11</td><td><strong>Search-R1</strong> (RL Search Tool Calling)</td><td>UIUC</td><td><a href="https://arxiv.org/abs/2503.09516" target="_blank" rel="noopener">2503.09516</a></td><td><a href="https://github.com/PeterGriffinJin/Search-R1" target="_blank" rel="noopener">PeterGriffinJin/Search-R1</a></td></tr>
+            <tr><td>12</td><td><strong>HippoRAG 2</strong> (Graph + PPR Memory)</td><td>Ohio State NLP</td><td><a href="https://arxiv.org/abs/2502.14802" target="_blank" rel="noopener">2502.14802</a></td><td><a href="https://github.com/OSU-NLP-Group/HippoRAG" target="_blank" rel="noopener">OSU-NLP-Group/HippoRAG</a></td></tr>
+            <tr><td>13</td><td><strong>A-MEM</strong> (Zettelkasten Agent Memory)</td><td>Rutgers</td><td><a href="https://arxiv.org/abs/2502.12110" target="_blank" rel="noopener">2502.12110</a></td><td><a href="https://github.com/agiresearch/A-mem" target="_blank" rel="noopener">agiresearch/A-mem</a></td></tr>
+            <tr><td>14</td><td><strong>MIRIX</strong> (6-Store Multi-Agent Memory)</td><td>Wang &amp; Chen</td><td><a href="https://arxiv.org/abs/2507.07957" target="_blank" rel="noopener">2507.07957</a></td><td><a href="https://github.com/Mirix-AI/MIRIX" target="_blank" rel="noopener">Mirix-AI/MIRIX</a></td></tr>
+            <tr><td>15</td><td><strong>OpenHands</strong> (Coding Agent Platform/SDK)</td><td>All Hands AI</td><td><a href="https://arxiv.org/abs/2407.16741" target="_blank" rel="noopener">2407.16741</a></td><td><a href="https://github.com/OpenHands/OpenHands" target="_blank" rel="noopener">OpenHands/OpenHands</a></td></tr>
+            <tr><td>16</td><td><strong>DeepConf</strong> (Confidence Trace Pruning)</td><td>Meta AI</td><td><a href="https://arxiv.org/abs/2508.15260" target="_blank" rel="noopener">2508.15260</a></td><td><a href="https://github.com/facebookresearch/deepconf" target="_blank" rel="noopener">facebookresearch/deepconf</a></td></tr>
+            <tr><td>17</td><td><strong>Qwen3-VL</strong> (256K Multimodal VLM)</td><td>Alibaba Qwen</td><td><a href="https://arxiv.org/abs/2511.21631" target="_blank" rel="noopener">2511.21631</a></td><td><a href="https://github.com/QwenLM/Qwen3-VL" target="_blank" rel="noopener">QwenLM/Qwen3-VL</a></td></tr>
+            <tr><td>18</td><td><strong>LLaDA</strong> (8B Masked Diffusion LLM)</td><td>GSAI / RUC</td><td><a href="https://arxiv.org/abs/2502.09992" target="_blank" rel="noopener">2502.09992</a></td><td><a href="https://github.com/ML-GSAI/LLaDA" target="_blank" rel="noopener">ML-GSAI/LLaDA</a></td></tr>
+            <tr><td>19</td><td><strong>2 OLMo 2 Furious</strong> (Fully Open Training)</td><td>AllenAI (AI2)</td><td><a href="https://arxiv.org/abs/2501.00656" target="_blank" rel="noopener">2501.00656</a></td><td><a href="https://github.com/allenai/OLMo" target="_blank" rel="noopener">allenai/OLMo</a></td></tr>
+            <tr><td>20</td><td><strong>Constitutional Classifiers</strong> (Jailbreak Defense)</td><td>Anthropic</td><td><a href="https://arxiv.org/abs/2501.18837" target="_blank" rel="noopener">2501.18837</a></td><td><em>Safety methodology paper</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <footer class="spread-footer">
+        <span>TOP 20 AI &amp; LLM RESEARCH PAPERS (2025–2026)</span>
+        <span>Repository: <a href="https://github.com/mshayeb/awesome-llm-papers-2026" target="_blank" rel="noopener">https://github.com/mshayeb/awesome-llm-papers-2026</a></span>
+      </footer>
+    </section>
+
+  </main>
+</div>
+
+<script src="scripts/book.js"></script>
+</body>
+</html>
